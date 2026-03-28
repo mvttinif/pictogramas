@@ -1,0 +1,9 @@
+# Common ignores
+.DS_Store
+*.log
+.gemini/
+.vs/
+.vscode/
+node_modules/
+dist/
+build/
